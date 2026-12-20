@@ -1,5 +1,10 @@
 /** @type {import('ts-jest').JestConfigWithTsJest} */
 module.exports = {
-  preset: "ts-jest",
   testEnvironment: "node",
+  transform: {
+    // Transpile only: ts-jest's type-checking language service crashes with
+    // TypeScript 5.9 ("Cannot read properties of undefined (reading
+    // 'sourceFile')"). Types are checked by `npm run typecheck`.
+    "^.+\\.ts$": ["ts-jest", { isolatedModules: true }],
+  },
 };

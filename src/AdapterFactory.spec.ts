@@ -1,9 +1,8 @@
 import Jimp from "jimp";
-import { describe } from "node:test";
 import { Adapter } from "./Adapter";
 import { AdapterFactory } from "./AdapterFactory";
 
-describe("shit", () => {
+describe("AdapterFactory class", () => {
   let image: Jimp;
   let factory: AdapterFactory;
   beforeEach(() => {

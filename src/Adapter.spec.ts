@@ -1,6 +1,5 @@
 import { resolve } from "path";
 import Jimp from "jimp";
-import { describe } from "node:test";
 import { Adapter } from "./Adapter";
 import { Viewport } from "@alxcube/lens";
 
