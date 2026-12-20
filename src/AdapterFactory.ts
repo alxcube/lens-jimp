@@ -1,5 +1,5 @@
 import Jimp from "jimp";
-import type { ImageAdapter, ImageAdapterFactory } from "../../lens";
+import type { ImageAdapter, ImageAdapterFactory } from "@alxcube/lens";
 import { Adapter } from "./Adapter";
 
 /**
